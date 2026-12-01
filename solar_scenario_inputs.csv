@@ -1,0 +1,8 @@
+Input,Value,Unit_or_Explanation
+System Capacity,10,kW
+Estimated Generation per kW per Day,4.5,kWh/kW/day — illustrative assumption
+Days per Year,365,days
+Electricity Tariff,8,INR per kWh — illustrative assumption
+Installed Project Cost,450000,INR — illustrative assumption
+Annual O&M Cost Rate,0.01,% of installed cost
+Self-consumption Share,1.0,% used on-site; export credit not included
